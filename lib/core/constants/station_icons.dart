@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../utils/text_utils.dart';
 
 /// Un icono del catálogo: clave (lo que se guarda), nombre visible e icono
