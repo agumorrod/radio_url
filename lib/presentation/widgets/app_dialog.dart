@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../core/constants/app_constants.dart';
 
 /// Botón de la botonera de los diálogos. TODOS los diálogos de la app lo usan,
